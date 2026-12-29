@@ -99,15 +99,20 @@ input{
     font-size: 14px;
     flex:1;
   }
+  .phone, .email{
+    flex: 1;
+    font-size: 12px;
+  }
   .extra{
-    margin-top: 4px;
-    padding-top: 12px;
+    /* margin-top: 4px; */
+    /* padding-top: 12px; */
     width: 100%;
     display: none;
-    flex-direction: column;
-    align-items: flex-start;
+    /* flex-direction: row; */
+    flex: auto;
+    align-items: center;
     gap:12px;
-    border-top: 1px solid #eaeaea;
+    /* border-top: 1px solid #eaeaea; */
   }
   &.expanded{
     .extra{
@@ -115,9 +120,9 @@ input{
     }
   }
   .actions{
-    width: 100%;
+    width: auto;
     justify-content: flex-end;
-    padding-top: 8px;
+    /* padding-top: 8px; */
   }
 
 }
